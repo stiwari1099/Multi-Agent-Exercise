@@ -1,0 +1,8 @@
+# core
+python-dotenv
+streamlit
+pytest
+
+# optional (AutoGen + Ollama extension)
+autogen>=0.2.0     # adjust to your installed version
+autogen-ext[ollama]
